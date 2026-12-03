@@ -3,7 +3,7 @@
 service=$1
 content=$2
 
-if [[$# -ne 2]]; then
+if [[ $# -ne 2 ]]; then
     echo "Codeberg only needs username, but Github need id+name"
     exit 1
 fi
